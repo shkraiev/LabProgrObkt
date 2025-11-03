@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Lalka",
+    "author": "Bolesław Prus",
+    "year": 1890,
+    "is_available": true
+  },
+  {
+    "title": "Pan Tadeusz",
+    "author": "Adam Mickiewicz",
+    "year": 1834,
+    "is_available": true
+  },
+  {
+    "title": "Solaris",
+    "author": "Stanisław Lem",
+    "year": 1961,
+    "is_available": true
+  }
+]
